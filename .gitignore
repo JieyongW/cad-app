@@ -1,0 +1,36 @@
+# Dependencies
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model weights (large files)
+backend/weights/
+
+# Generated outputs
+outputs/
+
+# Build
+frontend/dist/
+
+# Archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Docx files
+*.docx

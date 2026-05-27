@@ -1,0 +1,36 @@
+# PyTorch is installed separately by user (need to match CUDA version).
+# See README for install command.
+
+# Hugging Face stack — versions aligned with cadrille's Dockerfile
+transformers==4.50.3
+accelerate==0.34.2
+tokenizers==0.21.0
+safetensors>=0.4.5
+huggingface-hub>=0.27.0
+qwen-vl-utils==0.0.10
+
+# Geometry / rendering
+trimesh==4.5.3
+numpy>=1.26,<3
+scipy>=1.13
+scikit-image>=0.24
+Pillow>=10.0
+matplotlib>=3.8
+
+# CAD
+cadquery-ocp==7.7.2
+cadquery==2.4.0
+ezdxf>=1.3
+manifold3d>=2.5
+
+# Backend
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+websockets>=12.0
+pydantic>=2.5
+aiofiles>=23.2
+
+# Optional: flash-attn is fastest but tricky to install.
+# If pip fails, just skip it — model_runner.py falls back to SDPA automatically.
+# flash-attn==2.7.2.post1
